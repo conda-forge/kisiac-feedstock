@@ -1,5 +1,5 @@
 {% set name = "kisiac" %}
-{% set version = "2.4.1" %}
+{% set version = "2.4.2" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: f834e06315381a2430aba786290a90b17bf02096a6a7135f288b7b2d0ef17ccc
+  sha256: 24ca8c1161896f0151b9574b44d0036511e79f81d0257313261367d81bf7307e
 
 build:
   noarch: python
